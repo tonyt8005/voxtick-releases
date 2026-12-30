@@ -1,0 +1,5 @@
+code: 13
+name: 1.1.9
+sha256: 59e0b95b879b90a867c0a7a0b876c46176f640e18d919999fd985cee2d67e0e4
+file: RattleOff-13.apk
+notes: The calendar keeps finished tasks for a year
